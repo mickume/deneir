@@ -192,6 +192,8 @@ error, 2 usage, 130 interrupted.
 | `gemini-3.1-flash-image` | 512 1K 2K 4K | 14 (≤5 people) | fast drafts |
 | `gemini-3.1-flash-lite-image` | 1K | 3 | cheapest |
 
+TBD: update to newer Gemini
+
 Retired ids (`gemini-3-pro-image-preview`, `gemini-2.5-flash-image`) are
 refused with the replacement named. Prices in the sidecars follow the
 published per-token rates (`docs/research/01_gemini_image_api.md`).
